@@ -1,9 +1,65 @@
 [
   {
-    "tweetText": "Google is testing a new AI tool that lets Android users create their own custom widgets. It makes personalizing your phone easier and more fun. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "tweetText": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Mon, 30 Nov 2026 08:00:00 +0000"
+  },
+  {
+    "tweetText": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Mon, 30 Nov 2026 07:00:00 +0000"
+  },
+  {
+    "tweetText": "Apple’s improving Siri AI responses through licensing deals with several news publishers — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-11-27T14:00:00.000Z"
+    "publishedAt": "2026-11-30T15:15:41.000Z"
+  },
+  {
+    "tweetText": "Anthropic’s CEO is still calling for someone to put the brakes on AI — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-11-30T15:10:04.000Z"
+  },
+  {
+    "tweetText": "Now Jensen Huang says Nvidia will get tough on AI export controls — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-11-30T15:03:11.000Z"
+  },
+  {
+    "tweetText": "Amazon launches AI office apps to challenge Microsoft and Google — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-11-30T13:14:30.000Z"
+  },
+  {
+    "tweetText": "The Download: AI’s prediction revolution and Starlink’s Iran controversy — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Mon, 30 Nov 2026 13:10:00 +0000"
+  },
+  {
+    "tweetText": "Greater Zurich: A frontier lab for physical AI — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Mon, 30 Nov 2026 13:00:00 +0000"
+  },
+  {
+    "tweetText": "Grace Huckins is releasing a new book on how AI is changing science. It explores whether AI can help humans discover new knowledge rather than just processing data. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Mon, 30 Nov 2026 10:00:00 +0000"
   }
 ]
