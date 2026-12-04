@@ -1,72 +1,72 @@
 [
   {
-    "tweetText": "The demand for frontier intelligence — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "tweetText": "Introducing MedGemma 2: Our most capable open model for health AI developers — a significant development in AI that warrants attention. via Google Research Blog",
+    "articleUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "sourceName": "Google Research Blog",
+    "sourceHomeUrl": "https://research.google/blog/",
+    "publishedAt": "Thu, 03 Dec 2026 17:11:00 +0000"
+  },
+  {
+    "tweetText": "Intuit and OpenAI build NightFalcon to secure complex workflows — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/business/customer-stories/intuit",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT"
+    "publishedAt": "Thu, 03 Dec 2026 14:00:00 GMT"
   },
   {
-    "tweetText": "Joint statement on transition to post-quantum cryptography — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "tweetText": "Pillsbury is rethinking access to its collective legal knowledge — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/business/customer-stories/pillsbury",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT"
+    "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT"
   },
   {
-    "tweetText": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 — a significant development in AI that warrants attention. via BAIR Berkeley",
-    "articleUrl": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-    "sourceName": "BAIR Berkeley",
-    "sourceHomeUrl": "https://bair.berkeley.edu/blog/",
-    "publishedAt": "Wed, 02 Dec 2026 01:00:00 -0800"
-  },
-  {
-    "tweetText": "New Human Rights Complaint Targets OpenAI’s Emissions — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "tweetText": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Thu, 03 Dec 2026 00:00:00 +0000"
+    "publishedAt": "Thu, 03 Dec 2026 14:00:00 +0000"
   },
   {
-    "tweetText": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now) — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Wed, 02 Dec 2026 19:38:13 +0000"
-  },
-  {
-    "tweetText": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Wed, 02 Dec 2026 16:53:30 +0000"
-  },
-  {
-    "tweetText": "AI Has So Many Problems. Local AI Might Solve Them All — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Wed, 02 Dec 2026 11:00:00 +0000"
-  },
-  {
-    "tweetText": "Google says its new Gemini 4 voice model is faster — and can speak before you do — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "tweetText": "Silicon Valley, is this your king? — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-02T19:01:43.000Z"
+    "publishedAt": "2026-12-03T23:15:00.000Z"
   },
   {
-    "tweetText": "Instagram bans ‘unlabeled realistic AI content’ from recommendations — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "tweetText": "Rumors of the encryption AI apocalypse keep coming — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-02T16:00:00.000Z"
+    "publishedAt": "2026-12-03T22:59:14.000Z"
   },
   {
-    "tweetText": "OpenAI just dropped the cost of Dots by $80 a month — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "tweetText": "OpenAI slapped with a human rights complaint over its climate pollution — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-02T14:30:00.000Z"
+    "publishedAt": "2026-12-03T20:22:46.000Z"
+  },
+  {
+    "tweetText": "Google has a new game-making tool for ‘co-creation’ with AI — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-03T18:00:00.000Z"
+  },
+  {
+    "tweetText": "My AI shopping agent failed me on Black Friday — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-03T17:42:52.000Z"
+  },
+  {
+    "tweetText": "LinkedIn still has a ton of AI posts — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-03T17:30:05.000Z"
   }
 ]
