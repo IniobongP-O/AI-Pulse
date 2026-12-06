@@ -1,37 +1,23 @@
 [
   {
-    "tweetText": "Expanding AI access for California’s public servants — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/expanding-ai-access-california-government",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Fri, 04 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "tweetText": "Fantastic ML Discoveries and Where to Find Them — a significant development in AI that warrants attention. via BAIR Berkeley",
-    "articleUrl": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-    "sourceName": "BAIR Berkeley",
-    "sourceHomeUrl": "https://bair.berkeley.edu/blog/",
-    "publishedAt": "Sat, 05 Dec 2026 01:00:00 -0800"
-  },
-  {
-    "tweetText": "Vagueposting Is Fueling AI-Related Encryption Panic — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "tweetText": "Tidal Is Building a Safe Haven From AI Music Slop — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Sat, 05 Dec 2026 13:00:00 +0000"
+    "publishedAt": "Sun, 06 Dec 2026 12:00:00 +0000"
   },
   {
-    "tweetText": "Trump is flip-flopping on Jensen Huang — or is he? — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "tweetText": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-04T18:45:03.000Z"
+    "publishedAt": "2026-12-05T19:49:32.000Z"
   },
   {
-    "tweetText": "Hackers used AI tools to steal user contact and address data from DoorDash. This shows how AI is making cyberattacks more automated and dangerous. via The Verge AI.",
-    "articleUrl": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "tweetText": "How to train your robot, with Odyssey CEO Oliver Cameron — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-04T13:57:34.000Z"
+    "publishedAt": "2026-12-05T15:00:00.000Z"
   }
 ]
