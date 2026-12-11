@@ -1,72 +1,72 @@
 [
   {
-    "tweetText": "Investing in San Francisco — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+    "tweetText": "10 years: From a landmark paper to one million AI eye screenings — a significant development in AI that warrants attention. via Google Research Blog",
+    "articleUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "sourceName": "Google Research Blog",
+    "sourceHomeUrl": "https://research.google/blog/",
+    "publishedAt": "Fri, 11 Dec 2026 17:00:02 +0000"
+  },
+  {
+    "tweetText": "Introducing GPT‑6.3 Astra — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Thu, 10 Dec 2026 15:00:00 GMT"
+    "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT"
   },
   {
-    "tweetText": "Honoring human rights defenders — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/honoring-human-rights-defenders",
+    "tweetText": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Thu, 10 Dec 2026 14:00:00 GMT"
+    "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT"
   },
   {
-    "tweetText": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "tweetText": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Thu, 10 Dec 2026 18:38:50 +0000"
+    "publishedAt": "Fri, 11 Dec 2026 00:00:13 +0000"
   },
   {
-    "tweetText": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/flora-ai-ivy-agent/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Thu, 10 Dec 2026 14:00:00 +0000"
-  },
-  {
-    "tweetText": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Thu, 10 Dec 2026 08:00:00 +0000"
-  },
-  {
-    "tweetText": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Wed, 09 Dec 2026 21:00:00 +0000"
-  },
-  {
-    "tweetText": "Google’s new Gemini transcription models are built right into the app — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "tweetText": "OpenAI says GPT-6.3 Astra now natively understands video and audio — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-10T19:29:32.000Z"
+    "publishedAt": "2026-12-11T19:00:00.000Z"
   },
   {
-    "tweetText": "Cryptography for normies — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "tweetText": "Elizabeth Warren is sharpening her knives for the AI industry — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-10T17:37:01.000Z"
+    "publishedAt": "2026-12-11T13:00:00.000Z"
   },
   {
-    "tweetText": "Meet the man who designed Anthropic’s wild corporate structure — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "tweetText": "After outcry, Chamberlain decides it doesn’t own your data — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-10T15:00:00.000Z"
+    "publishedAt": "2026-12-11T09:07:13.000Z"
   },
   {
-    "tweetText": "I wore Google’s trendy new AI glasses for a week — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "tweetText": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-10T14:00:00.000Z"
+    "publishedAt": "2026-12-10T21:59:56.000Z"
+  },
+  {
+    "tweetText": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "tweetText": "AI is infiltrating IVF. We don’t know if it’s actually helping. — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000"
   }
 ]
