@@ -1,72 +1,44 @@
 [
   {
-    "tweetText": "10 years: From a landmark paper to one million AI eye screenings — a significant development in AI that warrants attention. via Google Research Blog",
-    "articleUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-    "sourceName": "Google Research Blog",
-    "sourceHomeUrl": "https://research.google/blog/",
-    "publishedAt": "Fri, 11 Dec 2026 17:00:02 +0000"
-  },
-  {
-    "tweetText": "Introducing GPT‑6.3 Astra — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT"
-  },
-  {
-    "tweetText": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "tweetText": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "tweetText": "AI Security Risks Have Created a ‘Closing Window of Peril’ — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Fri, 11 Dec 2026 00:00:13 +0000"
+    "publishedAt": "Sat, 12 Dec 2026 13:00:00 +0000"
   },
   {
-    "tweetText": "OpenAI says GPT-6.3 Astra now natively understands video and audio — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "tweetText": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Sat, 12 Dec 2026 10:30:00 +0000"
+  },
+  {
+    "tweetText": "Researchers derailed AI cyberattacks with video games — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-11T19:00:00.000Z"
+    "publishedAt": "2026-12-12T19:13:02.000Z"
   },
   {
-    "tweetText": "Elizabeth Warren is sharpening her knives for the AI industry — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "tweetText": "OpenAI’s new water and power numbers are missing the big picture — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-11T13:00:00.000Z"
+    "publishedAt": "2026-12-12T17:24:57.000Z"
   },
   {
-    "tweetText": "After outcry, Chamberlain decides it doesn’t own your data — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "tweetText": "AI fan films have none of their low-budget predecessors’ human charm — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-11T09:07:13.000Z"
+    "publishedAt": "2026-12-12T12:00:00.000Z"
   },
   {
-    "tweetText": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "tweetText": "Google’s SynthID Detector is checking for C2PA metadata now — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-10T21:59:56.000Z"
-  },
-  {
-    "tweetText": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan — a significant development in AI that warrants attention. via MIT Technology Review",
-    "articleUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-    "sourceName": "MIT Technology Review",
-    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-    "publishedAt": "Fri, 11 Dec 2026 13:10:00 +0000"
-  },
-  {
-    "tweetText": "AI is infiltrating IVF. We don’t know if it’s actually helping. — a significant development in AI that warrants attention. via MIT Technology Review",
-    "articleUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-    "sourceName": "MIT Technology Review",
-    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-    "publishedAt": "Fri, 11 Dec 2026 10:00:00 +0000"
+    "publishedAt": "2026-12-11T23:13:05.000Z"
   }
 ]
