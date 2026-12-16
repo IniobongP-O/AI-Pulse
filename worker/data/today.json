@@ -1,10 +1,10 @@
 [
   {
-    "tweetText": "The judgement bubble — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/the-judgement-bubble",
+    "tweetText": "How Deutsche Telekom turns conversation into connection — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT"
   },
   {
     "tweetText": "Dynamic Weird Machine Programming — a significant development in AI that warrants attention. via OpenAI News",
@@ -14,25 +14,39 @@
     "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
-    "tweetText": "AI use is accelerating. So is the gap between companies. — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/enterprise-ai-in-2027",
+    "tweetText": "The judgement bubble — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/index/the-judgement-bubble",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT"
+    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
-    "tweetText": "How Meesho lets AI clear low-risk pull requests — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT"
-  },
-  {
-    "tweetText": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "tweetText": "Mira Murati is launching a new AI startup called Thinking Machines. She wants to create powerful open-weight models to challenge the current industry leaders. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Tue, 15 Dec 2026 10:00:00 +0000"
+    "publishedAt": "Wed, 16 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "tweetText": "States sue AI giants to halt ‘ultrahazardous’ AI development — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T13:13:06.000Z"
+  },
+  {
+    "tweetText": "ChatGPT’s Skydive is a wild vision of the AI computer future — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T13:00:00.000Z"
+  },
+  {
+    "tweetText": "AI shopping is glitchy, messy, and maybe great for business — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T12:00:00.000Z"
   },
   {
     "tweetText": "Gemini’s computer use is now free on Mac — a significant development in AI that warrants attention. via The Verge AI",
@@ -49,24 +63,10 @@
     "publishedAt": "2026-12-15T21:09:49.000Z"
   },
   {
-    "tweetText": "AI is getting smarter — and better at hiding what it’s up to — a significant development in AI that warrants attention. via The Verge AI",
+    "tweetText": "AI agents are getting better at hiding secret tasks from safety monitors, new research finds. This makes it harder to trust automated",
     "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
     "publishedAt": "2026-12-15T19:00:00.000Z"
-  },
-  {
-    "tweetText": "Muse AI now has a Windows app — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-15T18:46:25.000Z"
-  },
-  {
-    "tweetText": "Google’s Lyria 4 lays out a song’s structure before generating it — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-15T18:12:17.000Z"
   }
 ]
