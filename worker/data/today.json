@@ -1,31 +1,59 @@
 [
   {
-    "tweetText": "How Deutsche Telekom turns conversation into connection — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT"
+    "tweetText": "Building planetary resilience against disease outbreaks — a significant development in AI that warrants attention. via Google Research Blog",
+    "articleUrl": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "sourceName": "Google Research Blog",
+    "sourceHomeUrl": "https://research.google/blog/",
+    "publishedAt": "Wed, 16 Dec 2026 21:50:44 +0000"
   },
   {
-    "tweetText": "Dynamic Weird Machine Programming — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+    "tweetText": "PerfectTed is making AI everyone’s advantage — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/business/customer-stories/perfectted",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
+    "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT"
   },
   {
-    "tweetText": "The judgement bubble — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/the-judgement-bubble",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT"
-  },
-  {
-    "tweetText": "Mira Murati is launching a new AI startup called Thinking Machines. She wants to create powerful open-weight models to challenge the current industry leaders. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "tweetText": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Wed, 16 Dec 2026 11:00:00 +0000"
+    "publishedAt": "Thu, 17 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "tweetText": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Wed, 16 Dec 2026 20:45:00 +0000"
+  },
+  {
+    "tweetText": "You can talk to Muse on Meta’s AI smart glasses now — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T18:30:00.000Z"
+  },
+  {
+    "tweetText": "Google scraps plan to force schools to allow AI summaries to use search — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T18:20:59.000Z"
+  },
+  {
+    "tweetText": "OpenAI thinks AI agents need to get simpler — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T16:33:19.000Z"
+  },
+  {
+    "tweetText": "Photoshop and Lightroom will let you disable generative AI — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-16T15:45:27.000Z"
   },
   {
     "tweetText": "States sue AI giants to halt ‘ultrahazardous’ AI development — a significant development in AI that warrants attention. via The Verge AI",
@@ -40,33 +68,5 @@
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
     "publishedAt": "2026-12-16T13:00:00.000Z"
-  },
-  {
-    "tweetText": "AI shopping is glitchy, messy, and maybe great for business — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-16T12:00:00.000Z"
-  },
-  {
-    "tweetText": "Gemini’s computer use is now free on Mac — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-15T21:45:14.000Z"
-  },
-  {
-    "tweetText": "The New York Times reaches AI licensing deal with Google — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-15T21:09:49.000Z"
-  },
-  {
-    "tweetText": "AI agents are getting better at hiding secret tasks from safety monitors, new research finds. This makes it harder to trust automated",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-15T19:00:00.000Z"
   }
 ]
