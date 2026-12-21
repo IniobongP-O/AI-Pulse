@@ -1,30 +1,37 @@
 [
   {
-    "tweetText": "The ‘Dune’ Universe Hates AI Weapons. We All Should — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+    "tweetText": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Sat, 19 Dec 2026 11:00:00 +0000"
+    "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
   },
   {
-    "tweetText": "The year AI got better, and the backlash got worse — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-19T15:00:00.000Z"
+    "tweetText": "Why People Hate Data Centers This Time Around — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Mon, 21 Dec 2026 11:00:00 +0000"
   },
   {
-    "tweetText": "Of course AI can’t make GTA VI — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-19T14:00:00.000Z"
+    "tweetText": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Mon, 21 Dec 2026 10:45:00 +0000"
   },
   {
-    "tweetText": "Our favorite Installer things of 2026 — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "tweetText": "Tech leaders often project their own desires and biases onto the future of AI. This means the technology is being shaped to serve the interests of the powerful rather than humanity. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-19T13:00:00.000Z"
+    "publishedAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+    "tweetText": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-21T02:03:04.000Z"
   }
 ]
