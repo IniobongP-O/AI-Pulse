@@ -1,37 +1,72 @@
 [
   {
-    "tweetText": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Mon, 21 Dec 2026 12:00:00 +0000"
+    "tweetText": "Introducing OpenAI Voyager — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/index/voyager",
+    "sourceName": "OpenAI News",
+    "sourceHomeUrl": "https://openai.com/news/",
+    "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT"
   },
   {
-    "tweetText": "Why People Hate Data Centers This Time Around — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Mon, 21 Dec 2026 11:00:00 +0000"
+    "tweetText": "Researchers created Projection Healing to fix AI model errors caused by radiation in space. This allows neural networks to detect and repair their own damaged weights, doubling their survivability. via BAIR Berkeley",
+    "articleUrl": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "sourceName": "BAIR Berkeley",
+    "sourceHomeUrl": "https://bair.berkeley.edu/blog/",
+    "publishedAt": "Mon, 21 Dec 2026 13:30:00 -0800"
   },
   {
-    "tweetText": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Mon, 21 Dec 2026 10:45:00 +0000"
+    "tweetText": "Learning Continually from Inference Compute — a significant development in AI that warrants attention. via BAIR Berkeley",
+    "articleUrl": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+    "sourceName": "BAIR Berkeley",
+    "sourceHomeUrl": "https://bair.berkeley.edu/blog/",
+    "publishedAt": "Mon, 21 Dec 2026 12:54:00 -0800"
   },
   {
-    "tweetText": "Tech leaders often project their own desires and biases onto the future of AI. This means the technology is being shaped to serve the interests of the powerful rather than humanity. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "tweetText": "Audiences Don’t Want AI. Hollywood Should Listen to Them — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Tue, 22 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "tweetText": "Congress Just Took the AI Chip War Against China Into Its Own Hands — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "sourceName": "WIRED AI",
+    "sourceHomeUrl": "https://wired.com/tag/ai/",
+    "publishedAt": "Mon, 21 Dec 2026 21:52:38 +0000"
+  },
+  {
+    "tweetText": "Nvidia scandal propels Congress to crack down on chip exports — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-21T12:00:00.000Z"
+    "publishedAt": "2026-12-21T23:05:26.000Z"
   },
   {
-    "tweetText": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "tweetText": "Anthropic debuts new models with controversial restrictions on AI research — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-21T02:03:04.000Z"
+    "publishedAt": "2026-12-21T19:00:00.000Z"
+  },
+  {
+    "tweetText": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-21T15:00:00.000Z"
+  },
+  {
+    "tweetText": "Instinct is the first AI agent given access to Amazon listings — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-21T14:00:00.000Z"
+  },
+  {
+    "tweetText": "AI in science: 5 existential questions, answered — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000"
   }
 ]
