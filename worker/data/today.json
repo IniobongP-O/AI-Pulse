@@ -1,72 +1,65 @@
 [
   {
-    "tweetText": "Introducing OpenAI Voyager — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/voyager",
+    "tweetText": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/index/chatgpt-financial-services-updates",
     "sourceName": "OpenAI News",
     "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT"
+    "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT"
   },
   {
-    "tweetText": "Researchers created Projection Healing to fix AI model errors caused by radiation in space. This allows neural networks to detect and repair their own damaged weights, doubling their survivability. via BAIR Berkeley",
-    "articleUrl": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "sourceName": "BAIR Berkeley",
-    "sourceHomeUrl": "https://bair.berkeley.edu/blog/",
-    "publishedAt": "Mon, 21 Dec 2026 13:30:00 -0800"
+    "tweetText": "An update on OpenAI’s approach to safety cases — a significant development in AI that warrants attention. via OpenAI News",
+    "articleUrl": "https://openai.com/index/openai-safety-cases-update",
+    "sourceName": "OpenAI News",
+    "sourceHomeUrl": "https://openai.com/news/",
+    "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT"
   },
   {
-    "tweetText": "Learning Continually from Inference Compute — a significant development in AI that warrants attention. via BAIR Berkeley",
-    "articleUrl": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-    "sourceName": "BAIR Berkeley",
-    "sourceHomeUrl": "https://bair.berkeley.edu/blog/",
-    "publishedAt": "Mon, 21 Dec 2026 12:54:00 -0800"
-  },
-  {
-    "tweetText": "Audiences Don’t Want AI. Hollywood Should Listen to Them — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+    "tweetText": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Tue, 22 Dec 2026 11:00:00 +0000"
+    "publishedAt": "Wed, 23 Dec 2026 10:30:00 +0000"
   },
   {
-    "tweetText": "Congress Just Took the AI Chip War Against China Into Its Own Hands — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "tweetText": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Mon, 21 Dec 2026 21:52:38 +0000"
+    "publishedAt": "Tue, 22 Dec 2026 18:00:43 +0000"
   },
   {
-    "tweetText": "Nvidia scandal propels Congress to crack down on chip exports — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "tweetText": "This $99 phone has a vibe-codable OS — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-21T23:05:26.000Z"
+    "publishedAt": "2026-12-23T10:39:56.000Z"
   },
   {
-    "tweetText": "Anthropic debuts new models with controversial restrictions on AI research — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "tweetText": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-21T19:00:00.000Z"
+    "publishedAt": "2026-12-22T22:54:35.000Z"
   },
   {
-    "tweetText": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "tweetText": "Mathematicians challenge OpenAI to show its receipts — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-21T15:00:00.000Z"
+    "publishedAt": "2026-12-22T19:43:10.000Z"
   },
   {
-    "tweetText": "Instinct is the first AI agent given access to Amazon listings — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "tweetText": "Google admits AI search is making ‘far fewer people’ visit websites — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-21T14:00:00.000Z"
+    "publishedAt": "2026-12-22T13:27:18.000Z"
   },
   {
-    "tweetText": "AI in science: 5 existential questions, answered — a significant development in AI that warrants attention. via MIT Technology Review",
-    "articleUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "tweetText": "The Download: The year’s worst tech and biology’s AI reckoning — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
     "sourceName": "MIT Technology Review",
     "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-    "publishedAt": "Tue, 22 Dec 2026 10:00:00 +0000"
+    "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000"
   }
 ]
