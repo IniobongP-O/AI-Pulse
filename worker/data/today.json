@@ -1,65 +1,65 @@
 [
   {
-    "tweetText": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 22 Dec 2026 19:00:00 GMT"
-  },
-  {
-    "tweetText": "An update on OpenAI’s approach to safety cases — a significant development in AI that warrants attention. via OpenAI News",
-    "articleUrl": "https://openai.com/index/openai-safety-cases-update",
-    "sourceName": "OpenAI News",
-    "sourceHomeUrl": "https://openai.com/news/",
-    "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT"
-  },
-  {
-    "tweetText": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "tweetText": "The Year the Internet Learned to Stop Worrying and Love Fake Content — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Wed, 23 Dec 2026 10:30:00 +0000"
+    "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000"
   },
   {
-    "tweetText": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "tweetText": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Tue, 22 Dec 2026 18:00:43 +0000"
+    "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000"
   },
   {
-    "tweetText": "This $99 phone has a vibe-codable OS — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "tweetText": "OpenAI resumes testing model that wrote poetry and held a wedding — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-23T10:39:56.000Z"
+    "publishedAt": "2026-12-24T10:50:37.000Z"
   },
   {
-    "tweetText": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "tweetText": "Anthropic’s AI models could get better at evading oversight, safety researchers warn — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-22T22:54:35.000Z"
+    "publishedAt": "2026-12-23T16:07:21.000Z"
   },
   {
-    "tweetText": "Mathematicians challenge OpenAI to show its receipts — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "tweetText": "Claude is refusing to do a ton of math now — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-22T19:43:10.000Z"
+    "publishedAt": "2026-12-23T15:13:22.000Z"
   },
   {
-    "tweetText": "Google admits AI search is making ‘far fewer people’ visit websites — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "tweetText": "Friend’s AI pendant is now $999 per month — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-22T13:27:18.000Z"
+    "publishedAt": "2026-12-23T14:03:21.000Z"
   },
   {
-    "tweetText": "The Download: The year’s worst tech and biology’s AI reckoning — a significant development in AI that warrants attention. via MIT Technology Review",
-    "articleUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "tweetText": "Meta claimed its smart glasses hide faces and audio to protect privacy, but the feature was barely mentioned until now. This raises concerns about how much personal data the company actually collects. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-23T12:30:00.000Z"
+  },
+  {
+    "tweetText": "AI is giving people an extreme case of future shock — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
     "sourceName": "MIT Technology Review",
     "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-    "publishedAt": "Tue, 22 Dec 2026 13:10:00 +0000"
+    "publishedAt": "Thu, 24 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "tweetText": "The Download: Science’s existential AI crisis and the right to know — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Wed, 23 Dec 2026 13:10:00 +0000"
   }
 ]
