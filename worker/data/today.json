@@ -1,37 +1,51 @@
 [
   {
-    "tweetText": "Math Drama Is Officially the Sexiest Drama — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "tweetText": "Get Ready for AI in Your Brain — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Mon, 28 Dec 2026 11:00:00 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 11:00:00 +0000"
   },
   {
-    "tweetText": "The Most Dangerous People on the Internet in 2026 — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+    "tweetText": "The Worst Hacks of 2026 — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/the-worst-hacks-of-2026/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Mon, 28 Dec 2026 10:00:00 +0000"
+    "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
   },
   {
-    "tweetText": "I’m ready to hand my inbox over to AI — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "tweetText": "Claude’s office suite is a logical step toward workplace slopification — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-28T13:00:00.000Z"
+    "publishedAt": "2026-12-29T13:00:00.000Z"
   },
   {
-    "tweetText": "The year AI broke our faith in the written world — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "tweetText": "A guide to Congress’ big plans for Big Tech — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-28T12:30:00.000Z"
+    "publishedAt": "2026-12-29T13:00:00.000Z"
   },
   {
-    "tweetText": "The AI race to where? — a significant development in AI that warrants attention. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "tweetText": "Anthropic removed a hidden module from the Claude desktop app that was scanning user devices for data. This matters because the feature was criticized as spyware for collecting detailed hardware and activity info. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-28T12:00:00.000Z"
+    "publishedAt": "2026-12-29T11:11:29.000Z"
+  },
+  {
+    "tweetText": "Trump won't sign a bill limiting China's access to advanced AI chips, but will let it become law. That means the tougher export rules still take effect despite his objections. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-28T15:13:10.000Z"
+  },
+  {
+    "tweetText": "Four predictions for cybersecurity in 2027 — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "sourceName": "MIT Technology Review",
+    "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
   }
 ]
