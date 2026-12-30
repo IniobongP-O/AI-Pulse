@@ -1,17 +1,31 @@
 [
   {
-    "tweetText": "Get Ready for AI in Your Brain — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "tweetText": "AI Agents Are Destroying Online Privacy in Entirely New Ways — a significant development in AI that warrants attention. via WIRED AI",
+    "articleUrl": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "sourceName": "WIRED AI",
     "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Tue, 29 Dec 2026 11:00:00 +0000"
+    "publishedAt": "Wed, 30 Dec 2026 11:00:00 +0000"
   },
   {
-    "tweetText": "The Worst Hacks of 2026 — a significant development in AI that warrants attention. via WIRED AI",
-    "articleUrl": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-    "sourceName": "WIRED AI",
-    "sourceHomeUrl": "https://wired.com/tag/ai/",
-    "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
+    "tweetText": "Google is removing the Camera Coach AI feature from Pixel 10 and 11 devices. This shows the company is struggling to keep its hyped launch features. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-30T11:00:48.000Z"
+  },
+  {
+    "tweetText": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-29T22:44:41.000Z"
+  },
+  {
+    "tweetText": "PlayStation has been training AI on your personal data for months — a significant development in AI that warrants attention. via The Verge AI",
+    "articleUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "sourceName": "The Verge AI",
+    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
+    "publishedAt": "2026-12-29T13:57:14.000Z"
   },
   {
     "tweetText": "Claude’s office suite is a logical step toward workplace slopification — a significant development in AI that warrants attention. via The Verge AI",
@@ -21,31 +35,17 @@
     "publishedAt": "2026-12-29T13:00:00.000Z"
   },
   {
-    "tweetText": "A guide to Congress’ big plans for Big Tech — a significant development in AI that warrants attention. via The Verge AI",
+    "tweetText": "Democrats won a majority in Congress and plan to regulate Big Tech and AI. This gives them a real chance to pass laws on tech accountability and energy costs. via The Verge AI.",
     "articleUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
     "sourceName": "The Verge AI",
     "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
     "publishedAt": "2026-12-29T13:00:00.000Z"
   },
   {
-    "tweetText": "Anthropic removed a hidden module from the Claude desktop app that was scanning user devices for data. This matters because the feature was criticized as spyware for collecting detailed hardware and activity info. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-29T11:11:29.000Z"
-  },
-  {
-    "tweetText": "Trump won't sign a bill limiting China's access to advanced AI chips, but will let it become law. That means the tougher export rules still take effect despite his objections. via The Verge AI",
-    "articleUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "sourceName": "The Verge AI",
-    "sourceHomeUrl": "https://theverge.com/ai-artificial-intelligence",
-    "publishedAt": "2026-12-28T15:13:10.000Z"
-  },
-  {
-    "tweetText": "Four predictions for cybersecurity in 2027 — a significant development in AI that warrants attention. via MIT Technology Review",
-    "articleUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "tweetText": "Job titles of the future: Neural implant trainer — a significant development in AI that warrants attention. via MIT Technology Review",
+    "articleUrl": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
     "sourceName": "MIT Technology Review",
     "sourceHomeUrl": "https://www.technologyreview.com/topic/artificial-intelligence/",
-    "publishedAt": "Tue, 29 Dec 2026 10:00:00 +0000"
+    "publishedAt": "Wed, 30 Dec 2026 10:00:00 +0000"
   }
 ]
